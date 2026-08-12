@@ -1,0 +1,49 @@
+{
+	"name": "AzureSqlTable1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase2",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"paramtable": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "tablename",
+				"type": "varchar"
+			},
+			{
+				"name": "watermarkcolumn",
+				"type": "varchar"
+			},
+			{
+				"name": "watermarkvalue",
+				"type": "datetime2",
+				"scale": 7
+			},
+			{
+				"name": "sqlquery",
+				"type": "varchar"
+			},
+			{
+				"name": "active",
+				"type": "bit"
+			}
+		],
+		"typeProperties": {
+			"schema": {
+				"value": "@split(dataset().paramtable,'.')[0]",
+				"type": "Expression"
+			},
+			"table": {
+				"value": "@split(dataset().paramtable,'.')[1]",
+				"type": "Expression"
+			}
+		}
+	}
+}

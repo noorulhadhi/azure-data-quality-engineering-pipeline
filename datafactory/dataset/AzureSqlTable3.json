@@ -1,0 +1,38 @@
+{
+	"name": "AzureSqlTable3",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase2",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "tablename",
+				"type": "varchar"
+			},
+			{
+				"name": "watermarkcolumn",
+				"type": "varchar"
+			},
+			{
+				"name": "watermarkvalue",
+				"type": "datetime2",
+				"scale": 7
+			},
+			{
+				"name": "sqlquery",
+				"type": "varchar"
+			},
+			{
+				"name": "active",
+				"type": "bit"
+			}
+		],
+		"typeProperties": {
+			"schema": "dqr",
+			"table": "incremental_load_mappings"
+		}
+	}
+}

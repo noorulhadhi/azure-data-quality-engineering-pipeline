@@ -1,0 +1,15 @@
+{
+	"name": "hadidf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "20a52b33-6e9b-49f4-80ff-4333806f9c25",
+		"tenantId": "9a4f22c2-11b7-45e0-986e-812bf93427c4"
+	}
+}

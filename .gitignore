@@ -1,0 +1,38 @@
+# VS Code
+.vscode/
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Databricks local configuration
+.databricks/
+
+# Azure / local configuration
+.env
+.env.*
+*.local
+
+# Credentials / secrets
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.json
+credentials.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Power BI local/cache files
+.cache/

@@ -1,0 +1,35 @@
+{
+	"name": "AzureSqlTable2",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "dqcheckid",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "dqrulename",
+				"type": "varchar"
+			},
+			{
+				"name": "dqruletype",
+				"type": "varchar"
+			},
+			{
+				"name": "lastmodifieddate",
+				"type": "datetime2",
+				"scale": 7
+			}
+		],
+		"typeProperties": {
+			"schema": "dqr",
+			"table": "dqchecks"
+		}
+	}
+}
